@@ -1,22 +1,21 @@
 # ESP32-P4 Edge Display Terminal
 
-> A docs-first prototype of a 7-inch touch-enabled edge display terminal built with ESP32-P4, ESP-IDF, and LVGL.
+> 基于 ESP32-P4、ESP-IDF 与 LVGL 的 7 英寸触控显示终端 bring-up 记录。
+> A docs-first bring-up case study for a 7-inch ESP32-P4 touch display terminal.
 
 ## 项目定位（Overview）
 
-这是一个基于 ESP32-P4、ESP-IDF 与 LVGL 9 的 7 英寸触控边缘显示终端（Edge Display Terminal）原型。
+这是一个围绕 ESP32-P4 7 英寸触控开发板展开的嵌入式显示终端原型。项目重点不是包装成完整产品，而是记录一条可验证的硬件与 UI bring-up 路径：从板级资料阅读、显示与触摸链路验证，到 LVGL 中文 UI、TF 存储和 Ethernet 网络连通性测试。
 
-项目重点不是包装成完整产品，而是记录一条可验证的软硬件协同开发路径：阅读硬件资料，完成板级适配（Board Bring-up），打通显示、触摸、中文 UI、本地存储和有线网络，再为本地服务或 AI Agent 控制显示内容预留演进方向。
+当前公开仓库采用 docs-first 形式，只整理技术路线、验证结果、工程边界和后续计划，不迁移原始源码、原厂备份、私有 UI 素材或设备数据。
 
-该项目适合作为以下求职方向的工程案例：
+这个项目主要用于说明：
 
-- 智能硬件与边缘终端
-- 嵌入式 UI 与人机交互
-- 工业 / 车载显示系统需求分析
-- ESP-IDF 板级开发与外设联调
-- AI Agent 的设备侧显示入口
-
-当前公开仓库采用 **docs-first** 形式，仅呈现技术路线、验证结果、工程边界和后续规划，不迁移私有项目源码与设备数据。
+* 如何基于 ESP-IDF 组织 ESP32-P4 显示终端项目；
+* 如何完成 MIPI-DSI 屏幕、GT911 触摸与背光等板级 bring-up；
+* 如何在 LVGL 中实现中文状态页、触摸交互和基础状态切换；
+* 如何验证 TF / SDMMC 存储与 RJ45 Ethernet DHCP 网络链路；
+* 后续如何向本地服务或 Agent 控制显示内容的方向扩展。
 
 ## 当前完成度（Current Status）
 
